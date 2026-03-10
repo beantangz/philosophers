@@ -1,4 +1,4 @@
-# Philosophers
+# Living threads
 
 <p align="center">
   <img src="https://github.com/mcombeau/mcombeau/blob/main/42_badges/philosophersn.png" alt="Philosophers 42 project badge"/>
@@ -6,8 +6,8 @@
 
 ## Description
 
-**Philosophers** is a project from the 42 school common core.  
-It is an introduction to **multithreading**, **process synchronization**, and **race condition management** through the classic *Dining Philosophers Problem*.
+ 
+This project is an introduction to **multithreading**, **process synchronization**, and **race condition management** through the classic *Dining Philosophers Problem*.
 
 The objective is to simulate philosophers sitting around a table, alternating between **thinking**, **eating**, and **sleeping**, while sharing forks and avoiding **deadlocks** and **data races**.
 
